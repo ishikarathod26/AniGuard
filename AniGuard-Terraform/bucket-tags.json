@@ -1,0 +1,12 @@
+{
+  "TagSet": [
+    {
+      "Key": "Name",
+      "Value": "AniGuard deployment Bucket"
+    },
+    {
+      "Key": "Project",
+      "Value": "AniGuard"
+    }
+  ]
+}

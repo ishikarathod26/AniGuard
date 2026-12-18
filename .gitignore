@@ -1,0 +1,47 @@
+﻿# Python
+.venv/
+**/__pycache__/
+*.py[cod]
+*.log
+
+# Generated files
+**/runs/
+**/logs/
+**/outputs/
+PyWhatKit_DB.txt
+
+# Dataset
+**/nilgai.v2i.yolov8/
+*.zip
+
+# Terraform
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+**/ssm-params.json
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Pretrained duplicate models
+**/yolov8n.pt
+yolov8n.pt
+
+# AI tool runtime files
+.github/modernize/
+
+# Local deployment archives
+AniGuard-EC2.zip
+
+# Unnecessary setup script
+AniGuard/get-pip.py

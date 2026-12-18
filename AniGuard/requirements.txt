@@ -1,0 +1,10 @@
+opencv-python
+twilio
+pyserial
+numpy
+requests
+plyer
+ultralytics
+streamlit
+pillow
+pywhatkit
